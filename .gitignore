@@ -1,0 +1,13 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Generated test reports
+gpu_report_*.json
+gpu_report_*.txt
+
+# Cumulative inventory log (runtime artefact — not stored in repo)
+gpu_onboard_log.csv

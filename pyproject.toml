@@ -1,0 +1,15 @@
+[project]
+name = "gpu-onboard"
+version = "0.1.0"
+description = "NVIDIA GPU onboarding and stress test tool"
+requires-python = ">=3.9"
+dependencies = [
+    "torch",          # CUDA memory fill + stress test (installs CUDA runtime)
+    "numpy",          # required by torch
+    "colorama",       # coloured terminal output (cross-platform)
+]
+
+# If you prefer cupy over torch (smaller install), comment out torch above
+# and uncomment the appropriate cupy line for your CUDA version:
+#   cupy-cuda11x   (CUDA 11.x)
+#   cupy-cuda12x   (CUDA 12.x)
